@@ -5,15 +5,15 @@
   },
   "kernel": {
     "name": "ros_kernel",
-    "version": "0.4.0",
+    "version": "0.4.1",
     "codename": "rumi",
-    "build": "9d441794",
+    "build": "fdb04088",
     "arch": "x86_64",
-    "filename": "kernel/ros_kernel-v0.4.0-rumi",
-    "size": 23958672,
-    "sha256": "9d4417942679ab651ad5a37a5ce7f146282c691efc361dab62eb4cfd0b043395",
-    "release_date": "2026-12-04T15:52:31Z",
-    "changelog": "ROS 0.4.0-rumi build 9d441794"
+    "filename": "kernel/ros_kernel-v0.4.1-rumi",
+    "size": 24043432,
+    "sha256": "fdb04088b89ddfcd2e4eb8bd6e640fb19713530e74d936c4e31380e776a0a292",
+    "release_date": "2026-12-04T16:01:01Z",
+    "changelog": "ROS 0.4.1-rumi build fdb04088"
   },
   "packages": [
     {
