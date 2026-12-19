@@ -12,7 +12,7 @@ arch = "x86_64"
 filename = "kernel/ros_kernel-v0.4.2-rumi"
 size = 26260416
 sha256 = "2751841c66ddb950311fe1557eef2c54de8ef8a9fcab9ee9117a698086392798"
-release_date = "2026-12-19T15:05:07Z"
+release_date = "2026-12-19T15:18:26Z"
 changelog = "ROS 0.4.2-rumi build 2751841c"
 
 [[package]]
