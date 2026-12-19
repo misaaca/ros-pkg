@@ -12,7 +12,7 @@
     "filename": "kernel/ros_kernel-v0.4.2-rumi",
     "size": 26129048,
     "sha256": "66f3415ae651e7c2d96740d1ff2f74b8fb021f95ff94f9893067b90357d39772",
-    "release_date": "2026-12-17T15:40:07Z",
+    "release_date": "2026-12-19T14:51:14Z",
     "changelog": "ROS 0.4.2-rumi build 66f3415a"
   },
   "packages": [
