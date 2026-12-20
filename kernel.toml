@@ -1,0 +1,11 @@
+[kernel]
+name = "ros_kernel"
+version = "0.4.4"
+codename = "rumi"
+build = "1ffe14d4"
+arch = "x86_64"
+filename = "kernel/ros_kernel-v0.4.4-rumi"
+size = 26509320
+sha256 = "1ffe14d468d5895727a2200d9e358508b26230a67999300d96bcc831ff2bd9f9"
+release_date = "2026-12-20T16:16:57Z"
+changelog = "ROS 0.4.4-rumi build 1ffe14d4"
