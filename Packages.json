@@ -7,13 +7,13 @@
     "name": "ros_kernel",
     "version": "0.4.4",
     "codename": "rumi",
-    "build": "b1a79b00",
+    "build": "49940930",
     "arch": "x86_64",
     "filename": "kernel/ros_kernel-v0.4.4-rumi",
-    "size": 26540256,
-    "sha256": "b1a79b00f3160826cae1db80401b3cdbaebe037bee918ce2d24b2013fc045f39",
-    "release_date": "2026-12-20T17:13:54Z",
-    "changelog": "ROS 0.4.4-rumi build b1a79b00"
+    "size": 26544680,
+    "sha256": "49940930a2438a71a91e4407b41da34d575df3abe6bccdb25caabbe2d6c733e4",
+    "release_date": "2026-12-21T14:50:26Z",
+    "changelog": "ROS 0.4.4-rumi build 49940930"
   },
   "packages": [
     {
