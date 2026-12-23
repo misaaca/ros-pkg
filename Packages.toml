@@ -7,13 +7,13 @@ url = "https://raw.githubusercontent.com/misaaca/ros-pkg/main"
 name = "ros_kernel"
 version = "0.5"
 codename = "rumi"
-build = "f5ea734e"
+build = "6b8ec0e5"
 arch = "x86_64"
 filename = "kernel/ros_kernel-v0.5-rumi"
-size = 27981712
-sha256 = "f5ea734eee09884b304dcdc3f08363b5e79acc52692f95fdc5eea554b494e20e"
-release_date = "2026-12-23T18:40:31Z"
-changelog = "ROS 0.5-rumi build f5ea734e"
+size = 27995664
+sha256 = "6b8ec0e5329f1fd4d229c1304ee8b1d04bd494ecefb885146e7e6e61fe7745b8"
+release_date = "2026-12-23T19:00:13Z"
+changelog = "ROS 0.5-rumi build 6b8ec0e5"
 
 [[package]]
 name = "hello-ros"
