@@ -7,13 +7,13 @@
     "name": "ros_kernel",
     "version": "0.5",
     "codename": "rumi",
-    "build": "6e20a6a2",
+    "build": "6f41f6c5",
     "arch": "x86_64",
     "filename": "kernel/ros_kernel-v0.5-rumi",
-    "size": 28000000,
-    "sha256": "6e20a6a29d8f10176d71e2e0295bb3252fa21094552177eef041606cd3300a2e",
-    "release_date": "2026-12-24T15:14:40Z",
-    "changelog": "ROS 0.5-rumi build 6e20a6a2"
+    "size": 28004424,
+    "sha256": "6f41f6c597afee701b862454962bb45b288c54f83b7fcc73c6535b263c42806f",
+    "release_date": "2026-12-24T16:44:40Z",
+    "changelog": "ROS 0.5-rumi build 6f41f6c5"
   },
   "packages": [
     {
@@ -40,14 +40,14 @@
     },
     {
       "name": "ros-browser",
-      "version": "0.5.1",
+      "version": "0.5.2",
       "section": "utils",
       "arch": "x86_64",
       "description": "ROS Pure-Rust Sandboxed Ring-3 Web Browser (TLS 1.3, HTML/CSS/JS, SVG, WebP)",
       "dependencies": [],
-      "filename": "packages/ros-browser-0.5.1.rop",
-      "size": 1336872,
-      "sha256": "d7e17f8ee3e9a3394da807410be68449de8fbc172afd767943e3e7b7b9caf118"
+      "filename": "packages/ros-browser-0.5.2.rop",
+      "size": 1346400,
+      "sha256": "a7d864c97b8b847664148cee4a51f56046e1ae09810abb7a732ec846459b0e22"
     }
   ]
 }
