@@ -2,10 +2,10 @@
 name = "ros_kernel"
 version = "0.5"
 codename = "rumi"
-build = "6b8ec0e5"
+build = "6e20a6a2"
 arch = "x86_64"
 filename = "kernel/ros_kernel-v0.5-rumi"
-size = 27995664
-sha256 = "6b8ec0e5329f1fd4d229c1304ee8b1d04bd494ecefb885146e7e6e61fe7745b8"
-release_date = "2026-12-23T19:00:13Z"
-changelog = "ROS 0.5-rumi build 6b8ec0e5"
+size = 28000000
+sha256 = "6e20a6a29d8f10176d71e2e0295bb3252fa21094552177eef041606cd3300a2e"
+release_date = "2026-12-24T15:14:40Z"
+changelog = "ROS 0.5-rumi build 6e20a6a2"
