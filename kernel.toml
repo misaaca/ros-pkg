@@ -7,5 +7,5 @@ arch = "x86_64"
 filename = "kernel/ros_kernel-v0.5-rumi"
 size = 28004424
 sha256 = "6f41f6c597afee701b862454962bb45b288c54f83b7fcc73c6535b263c42806f"
-release_date = "2026-12-24T16:44:40Z"
+release_date = "2026-12-25T13:36:09Z"
 changelog = "ROS 0.5-rumi build 6f41f6c5"
